@@ -48,3 +48,25 @@ node tests/upstream.mjs
 The integration script creates a disposable internal network and a synthetic PostgreSQL fixture. It uses a mock mailbox. To change the test subnet set TEST_SUBNET. The upstream check reads source markers on main or a tag specified by POSTIZ_REF. It catches some changes in assumptions and cannot certify a complete Postiz release. Run the [staging checklist](INSTALL.md#verify) before upgrades.
 
 [Postiz project](https://github.com/gitroomhq/postiz-app) · [Upstream discussion on client approval](https://github.com/gitroomhq/postiz-app/issues/2570)
+
+<!-- bm1-verweise:start -->
+
+## More from BM1
+
+| Project | Purpose |
+| ------- | ------- |
+| [Fedbk](https://github.com/BM1-de/fedbk-extension) | Send website feedback with a screenshot from your browser |
+| [File No-Index](https://github.com/BM1-de/file_noindex) | Exclude individual TYPO3 files from search engine indexing |
+| [RatingStar TYPO3](https://github.com/BM1-de/ratingstar-typo3) | Display the RatingStar seal in TYPO3 |
+
+## About BM1
+
+<a href="https://bm1.de"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/bm1/logo-bm1-negativ.svg"><img src="docs/bm1/logo-bm1.svg" alt="BM1" width="180"></picture></a>
+
+Built and maintained by [BM1](https://bm1.de), Baumgärtner Marketing GmbH from
+Bayreuth, Germany: an agency for [websites](https://bm1.de/websites/),
+[web development](https://bm1.de/webentwicklung/), [SEO](https://bm1.de/seo/)
+and [custom digital solutions](https://bm1.de/digitale-spezial-themen/). If you need
+help with Postiz, your website or a custom integration, [talk to us](https://bm1.de/kontakt/).
+
+<!-- bm1-verweise:end -->

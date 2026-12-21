@@ -27,3 +27,25 @@ Bei neuen Beiträgen aus dem angebundenen Webeditor kann das Add-on den Erstelle
 **Wichtig:** Jeder mit dem Link kann freigeben und den Namen sowie den Zeitpunkt sehen. Der Name ist eine Selbstauskunft. Die erste Bestätigung je Version bleibt gespeichert. Die Screenshots zeigen Testdaten.
 
 Die Erweiterung hängt von der Oberfläche und dem Datenbankschema von Postiz ab. Nach Updates bitte die [Prüfschritte](INSTALL.md#verify) durchgehen.
+
+<!-- bm1-verweise:start -->
+
+## Weitere Projekte von BM1
+
+| Projekt | Zweck |
+| ------- | ------- |
+| [Fedbk](https://github.com/BM1-de/fedbk-extension) | Website-Feedback mit Screenshot direkt aus dem Browser senden |
+| [File No-Index](https://github.com/BM1-de/file_noindex) | Einzelne Dateien in TYPO3 von der Suchmaschinenindexierung ausschließen |
+| [RatingStar TYPO3](https://github.com/BM1-de/ratingstar-typo3) | Das RatingStar-Siegel in TYPO3 einbinden |
+
+## Über BM1
+
+<a href="https://bm1.de"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/bm1/logo-bm1-negativ.svg"><img src="docs/bm1/logo-bm1.svg" alt="BM1" width="180"></picture></a>
+
+Entwickelt und gepflegt von [BM1](https://bm1.de), der Baumgärtner Marketing GmbH aus
+Bayreuth: Agentur für [Websites](https://bm1.de/websites/),
+[Webentwicklung](https://bm1.de/webentwicklung/), [SEO](https://bm1.de/seo/) und
+[individuelle digitale Lösungen](https://bm1.de/digitale-spezial-themen/). Wenn Sie Hilfe mit Postiz, Ihrer Website oder einer Schnittstelle brauchen,
+[sprechen Sie uns an](https://bm1.de/kontakt/).
+
+<!-- bm1-verweise:end -->
