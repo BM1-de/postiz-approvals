@@ -1,0 +1,26 @@
+services:
+  fixture-db:
+    image: postgres:17.10-alpine
+    environment:
+      POSTGRES_DB: fixture
+      POSTGRES_HOST_AUTH_METHOD: trust
+    tmpfs: [/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "fixture"]
+      interval: 1s
+      retries: 30
+  app:
+    build: ..
+    environment:
+      ISOLATED_APPROVAL_FIXTURE: "yes"
+      PUBLIC_ORIGIN: https://example.org
+      POSTIZ_URL: http://postiz:5000
+    volumes:
+      - ../team-integration-test.mjs:/app/team-integration-test.mjs:ro
+      - ./config.json:/run/secrets/team:ro
+networks:
+  default:
+    internal: true
+    ipam:
+      config:
+        - subnet: ${TEST_SUBNET:-10.245.213.0/28}

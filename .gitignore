@@ -1,0 +1,13 @@
+node_modules/
+.env*
+*.db*
+*.sqlite*
+data/
+secrets/
+*.key
+.DS_Store
+README.intern.md
+docs/0*.png
+team.json
+*.dump
+*.log

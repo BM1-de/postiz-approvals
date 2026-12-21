@@ -1,0 +1,8 @@
+**
+!package.json
+!package-lock.json
+!server.mjs
+!team.mjs
+!groups.js
+!review.js
+!LICENSE

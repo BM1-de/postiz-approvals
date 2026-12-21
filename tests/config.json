@@ -1,0 +1,1 @@
+{"org":"org","connection":{"host":"fixture-db","database":"fixture","user":"postiz_approvals"},"smtp":{"host":"invalid.example.org","from":"no-reply@example.org"}}

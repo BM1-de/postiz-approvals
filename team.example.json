@@ -1,0 +1,17 @@
+{
+  "org": "REPLACE_WITH_ORGANIZATION_ID",
+  "connection": {
+    "host": "postiz-postgres",
+    "database": "postiz-db-local",
+    "user": "postiz_approvals",
+    "password": "REPLACE_WITH_DATABASE_PASSWORD"
+  },
+  "language": "en",
+  "smtp": {
+    "host": "smtp.example.org",
+    "port": 587,
+    "secure": false,
+    "auth": {"user": "notifications@example.org", "pass": "REPLACE_WITH_SMTP_PASSWORD"},
+    "from": "notifications@example.org"
+  }
+}
